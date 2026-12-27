@@ -1,5 +1,5 @@
 /* Rodagem: service worker (funciona sem internet depois da primeira visita) */
-const CACHE = 'rodagem-3738909fb3';
+const CACHE = 'rodagem-52f48aa118';
 const AUDIO = 'rodagem-audio'; // narração gravada: não é apagada nas atualizações
 const ARQUIVOS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
 
